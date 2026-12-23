@@ -106,6 +106,7 @@ L'implementazione modulare, eseguita tramite `main.py`, rappresenta la **version
 
 ## 3. **Dataset**
 Il progetto utilizza il dataset King County House Sales, originariamente disponibile su Kaggle (https://www.kaggle.com/harlfoxem/housesalesprediction). I dati, forniti durante un corso universitario, contengono informazioni sulle compravendite immobiliari registrate nella contea di King, negli Stati Uniti, tra maggio 2014 e maggio 2015.
+Il dataset originale è distribuito con licenza CC0 (Public Domain). I file utilizzati nel progetto sono stati forniti durante il corso universitario e mantengono come riferimento la fonte originale.
 
 Il dataset principale (`train_set_kc_house_data`) è composto da una variabile target Y e 18 features X, tra cui l'anno di costruzione dell'immobile, il numero di piani e altre caratteristiche delle abitazioni.
 
