@@ -1,6 +1,10 @@
-# House Price Prediction – Machine Learning Model Comparison
+# House Price Prediction – Comparazione di modelli di Machine Learning 
 
-Il progetto, eseguito con Python, si concentra sulla previsione dei prezzi degli immobili attraverso l'utilizzo di diversi algoritmi di Machine Learning.
+Click for: 
+🇬🇧[![English](https://img.shields.io/badge/English-README_EN-1565C0?style=plastic)](README_EN.md)
+
+Questo progetto, inizialmente sviluppato e testato utilizzando Jupyter Notebook e successivamente organizzato in moduli Python, si concentra sulla previsione dei prezzi degli immobili attraverso l'applicazione di diversi algoritmi di Machine Learning.
+
 I modelli considerati sono:
 
 - Linear Regression
@@ -16,12 +20,13 @@ Lo scopo finale è individuare il modello con le migliori capacità predittive e
 ## 1. Struttura del progetto
 
 ```text
-project/
+house_pricing_prediction/
 │
 ├── main.py
 ├── requirements.txt
 ├── test_experiments.ipynb
 ├── README.md
+├── README_EN.md
 ├── .gitignore
 │
 ├── dataset/
@@ -126,7 +131,7 @@ In particolare, vengono effettuate le operazioni di pulizia e preparazione del d
 Il dataset principale viene quindi organizzato in _training set_, _validation set_ e _test set_, mantenendo quest'ultimo separato durante le fasi di addestramento e selezione degli iperparametri.
 
 ## 5. **Scaling**
-Lo scaling delle feature viene effettuato utilizzando preprocessing.StandardScaler() per i modelli che ne traggono beneficio, come Linear Regression, LASSO, Ridge e Neural Network.
+Lo scaling delle feature viene effettuato utilizzando `preprocessing.StandardScaler()` per i modelli che ne traggono beneficio, come Linear Regression, LASSO, Ridge e Neural Network.
 
 Per evitare il data leakage, lo scaler viene sempre calcolato esclusivamente sui dati utilizzati per il training. Durante la k-fold cross-validation, per ogni fold lo scaler viene adattato (fit) solamente sui dati di training del fold e successivamente applicato ai dati di validation del fold. In questo modo, le informazioni contenute nei dati di validation non vengono utilizzate durante il processo di training.
 
@@ -175,6 +180,8 @@ Aprire il terminale e utilizzare il comando:
 ``` bash
 git clone <URL_DEL_REPOSITORY>
 ```
+dove <URL_DEL_REPOSITORY> deve essere sostituito dall'url vero e proprio.
+
 - **Scaricare il repository**
 
 In alternativa, è possibile scaricare il repository selezionando Code → Download ZIP direttamente dalla pagina GitHub.
